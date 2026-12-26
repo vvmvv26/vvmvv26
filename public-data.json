@@ -1,5 +1,5 @@
 {
-  "contributions": 3,
+  "contributions": 5,
   "days": [
     [
       {
@@ -107,7 +107,7 @@
         "today": false
       },
       {
-        "c": 3,
+        "c": 5,
         "day": 26,
         "today": true
       }
