@@ -1,5 +1,5 @@
 {
-  "contributions": 13,
+  "contributions": 3,
   "days": [
     [
       {
@@ -120,12 +120,7 @@
   "pins": [],
   "all": [],
   "stars": 0,
-  "repos": 2,
+  "repos": 1,
   "followers": 0,
-  "languages": [
-    [
-      "Python",
-      193234
-    ]
-  ]
+  "languages": []
 }

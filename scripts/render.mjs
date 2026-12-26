@@ -14,6 +14,10 @@ const dir=preview?'preview':'assets';
 fs.mkdirSync(dir,{recursive:true});
 for(const [k,v] of Object.entries(assets))fs.writeFileSync(dir+'/'+k.split('/')[1],v);
 if(!preview){
-  fs.writeFileSync('README.md',renderREADME(config,data,assets));
+  const activityUrl=config.buttons.items.find(item => item.icon === 'monitoring')?.url;
+  let readme=renderREADME(config,data,assets);
+  // GitHub renders SVGs as images; attach links in README, not inside SVG.
+  if(activityUrl) readme=readme.replace(/<picture><source media="\(prefers-color-scheme: dark\)" srcset="assets\/stats-dark\.svg"><img src="assets\/stats-light\.svg" width="100%" alt="[^"]*"><\/picture>/,card=>'<a href="'+activityUrl+'">'+card+'</a>');
+  fs.writeFileSync('README.md',readme);
   fs.writeFileSync('profile.json',JSON.stringify(config,null,2)+'\n');
 }
