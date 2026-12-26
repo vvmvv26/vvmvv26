@@ -160,7 +160,7 @@
       {
         "icon": "monitoring",
         "label": "Активность",
-        "url": "https://github.com/vvmvv26#js-contribution-activity-description",
+        "url": "https://github.com/search?q=author%3Avvmvv26+is%3Apublic&type=commits",
         "style": "tonal"
       }
     ]
