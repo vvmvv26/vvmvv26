@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "login": "vvmvv26",
+  "seed": "#668FFF",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "buttons",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "wave"
+  ],
+  "hidden": [
+    "socials",
+    "projects",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Привет, я",
+    "name": "vvmvv26",
+    "subtitle": "Бэкенд, ИИ и системная разработка.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux"
+      },
+      {
+        "icon": "brand:docker",
+        "label": "Docker"
+      },
+      {
+        "icon": "terminal",
+        "label": "Bash"
+      }
+    ]
+  },
+  "about": {
+    "title": "Что я делаю",
+    "items": [
+      {
+        "icon": "code",
+        "label": "Бэкенд, API и автоматизация"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "Локальные языковые модели"
+      },
+      {
+        "icon": "terminal",
+        "label": "Сети и информационная безопасность"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Мой стек",
+    "groups": [
+      {
+        "title": "Код",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "terminal",
+            "label": "Bash"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          }
+        ]
+      },
+      {
+        "title": "Системы",
+        "items": [
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "Nginx"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      },
+      {
+        "title": "ИИ и модели",
+        "items": [
+          {
+            "icon": "code",
+            "label": "Ollama"
+          },
+          {
+            "icon": "deployed_code",
+            "label": "LLM"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [],
+    "overrides": {},
+    "empty": "Открыть проект на GitHub.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Активность на GitHub",
+    "stars": "Звёзд",
+    "contributions": "Вкладов за год",
+    "repos": "Публичных репо",
+    "followers": "Подписчиков",
+    "calendar": "Последние 21 день",
+    "weekdays": "ВПВСЧПС",
+    "languages": "Языки публичных проектов",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Серия",
+    "current": "Текущая серия",
+    "longest": "Рекорд за год",
+    "days": "дн."
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": false
+  },
+  "buttons": {
+    "card": false,
+    "items": [
+      {
+        "icon": "brand:github",
+        "label": "Репозитории",
+        "url": "https://github.com/vvmvv26?tab=repositories",
+        "style": "filled"
+      },
+      {
+        "icon": "monitoring",
+        "label": "Активность",
+        "url": "https://github.com/vvmvv26#contribution-activity",
+        "style": "tonal"
+      }
+    ]
+  },
+  "palettes": {
+    "light": {
+      "primary": "#4a5c92",
+      "onPrimary": "#ffffff",
+      "primaryContainer": "#dbe1ff",
+      "onPrimaryContainer": "#324478",
+      "secondary": "#585e72",
+      "onSecondary": "#ffffff",
+      "secondaryContainer": "#dde1f9",
+      "onSecondaryContainer": "#414659",
+      "tertiary": "#745471",
+      "onTertiary": "#ffffff",
+      "tertiaryContainer": "#ffd6f8",
+      "onTertiaryContainer": "#5a3d58",
+      "error": "#ba1a1a",
+      "onError": "#ffffff",
+      "errorContainer": "#ffdad6",
+      "onErrorContainer": "#93000a",
+      "surface": "#faf8ff",
+      "surfaceDim": "#dad9e0",
+      "surfaceBright": "#faf8ff",
+      "surfaceContainerLowest": "#ffffff",
+      "surfaceContainerLow": "#f4f3fa",
+      "surfaceContainer": "#eeedf4",
+      "surfaceContainerHigh": "#e8e7ef",
+      "surfaceContainerHighest": "#e3e2e9",
+      "onSurface": "#1a1b21",
+      "onSurfaceVariant": "#45464f",
+      "outline": "#757680",
+      "outlineVariant": "#c5c6d0",
+      "inverseSurface": "#2f3036",
+      "inverseOnSurface": "#f1f0f7",
+      "inversePrimary": "#b3c5ff",
+      "scrim": "#000000",
+      "shadow": "#000000"
+    },
+    "dark": {
+      "primary": "#b3c5ff",
+      "onPrimary": "#1a2e60",
+      "primaryContainer": "#324478",
+      "onPrimaryContainer": "#dbe1ff",
+      "secondary": "#c1c6dd",
+      "onSecondary": "#2a3042",
+      "secondaryContainer": "#414659",
+      "onSecondaryContainer": "#dde1f9",
+      "tertiary": "#e2bbdc",
+      "onTertiary": "#422741",
+      "tertiaryContainer": "#5a3d58",
+      "onTertiaryContainer": "#ffd6f8",
+      "error": "#ffb4ab",
+      "onError": "#690005",
+      "errorContainer": "#93000a",
+      "onErrorContainer": "#ffdad6",
+      "surface": "#121318",
+      "surfaceDim": "#121318",
+      "surfaceBright": "#38393f",
+      "surfaceContainerLowest": "#0d0e13",
+      "surfaceContainerLow": "#1a1b21",
+      "surfaceContainer": "#1e1f25",
+      "surfaceContainerHigh": "#292a2f",
+      "surfaceContainerHighest": "#33343a",
+      "onSurface": "#e3e2e9",
+      "onSurfaceVariant": "#c5c6d0",
+      "outline": "#8f909a",
+      "outlineVariant": "#45464f",
+      "inverseSurface": "#e3e2e9",
+      "inverseOnSurface": "#2f3036",
+      "inversePrimary": "#4a5c92",
+      "scrim": "#000000",
+      "shadow": "#000000"
+    }
+  }
+}

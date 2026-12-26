@@ -1,0 +1,10 @@
+Expressive Profile by metawka, Material 3 Expressive profile generator.
+Source: https://github.com/metawka/expressive-profile
+MIT license (see LICENSE).
+We use the official renderer, with its network/write entry point removed.
+Google Sans Flex and Roboto Flex: SIL Open Font License.
+Material Symbols: Apache License 2.0.
+Simple Icons: CC0 1.0. Brand icons belong to the respective owners.
+Palette and content customized for VVMVV26; layout based on the publicly
+shared Expressive Profile configuration of Miroshka000.
+No personal achievements, name, city, school or private project references.
