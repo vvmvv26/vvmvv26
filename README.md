@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Мой стек"></picture>
 
-<a href="https://github.com/search?q=author%3Avvmvv26+is%3Apublic&amp;type=commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-77175ab7fdbb-dark.svg"><img src="assets/stats-77175ab7fdbb-light.svg" width="100%" alt="Активность на GitHub"></picture></a>
+<a href="https://github.com/search?q=author%3Avvmvv26+is%3Apublic&amp;type=commits"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dbf40d0131c8-dark.svg"><img src="assets/stats-dbf40d0131c8-light.svg" width="100%" alt="Активность на GitHub"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
